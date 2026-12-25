@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Lost &amp; Found</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Campus Lost &amp; Found</h1>
+    <p class="tagline">Lost something on campus? Search here or post it.</p>
+    <p id="mode"></p>
+    <button id="authBtn" type="button" hidden>Sign in with Google</button>
+  </header>
+  <main>
+    <form id="form">
+      <h2>Post an item</h2>
+      <label>Type<select name="type"><option value="lost">I lost this</option><option value="found">I found this</option></select></label>
+      <label>Item name<input name="title" required maxlength="60" placeholder="Black Casio calculator"></label>
+      <label>Category<select name="category"></select></label>
+      <label>Place<input name="place" required maxlength="60" placeholder="Library, 2nd floor"></label>
+      <label>Date<input name="date" type="date" required></label>
+      <label>Description<textarea name="details" maxlength="300" rows="3"></textarea></label>
+      <label>Your contact (email or phone)<input name="contact" required maxlength="80"></label>
+      <label>Photo (optional)<input name="photo" type="file" accept="image/*"></label>
+      <button>Post item</button>
+      <p id="msg" role="status"></p>
+    </form>
+    <section>
+      <div class="filters">
+        <input id="q" type="search" placeholder="Search items or places" aria-label="Search">
+        <select id="fType" aria-label="Type"><option value="">Lost and found</option><option value="lost">Lost</option><option value="found">Found</option></select>
+        <select id="fCat" aria-label="Category"><option value="">All categories</option></select>
+      </div>
+      <div id="list"></div>
+    </section>
+  </main>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
