@@ -2,6 +2,18 @@
 
 Students post lost or found items, search them, and get possible matches.
 Built with HTML, CSS, JavaScript and Firebase.
+## Live Demo
+https://t-7154.github.io/Lost-and-Found/
+
+## Screenshots
+### Home Feed
+![Home Feed](./home.jpg)
+
+### Search & Matching
+![Search and Matching](./search.jpg)
+
+### Post Lost or Found Item
+![Post Item](./post.jpg)
 
 ## Run it
 Open `index.html` in a browser. It starts in demo mode.
